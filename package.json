@@ -1,0 +1,29 @@
+{
+  "name": "namaste-react",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "parcel index.html",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hariomruhela/Namaste-React.git"
+  },
+  "author": "Hariom Ruhela",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Hariomruhela/Namaste-React/issues"
+  },
+  "homepage": "https://github.com/Hariomruhela/Namaste-React#readme",
+  "devDependencies": {
+    "parcel": "^2.16.1"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.17",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.6",
+    "tailwindcss": "^4.1.17"
+  }
+}
